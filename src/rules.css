@@ -1,0 +1,115 @@
+.rule-center {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.rule-center section,
+.rule-center form {
+  min-width: 0;
+}
+.rule-stats,
+.rule-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+.rule-stats div {
+  padding: 14px;
+  background: #f5f8f2;
+  border-radius: 12px;
+  color: #425268;
+  font-size: 14px;
+}
+.rule-stats strong {
+  display: block;
+  color: #182334;
+  font-size: 26px;
+}
+.rule-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid #e1e5ea;
+}
+.rule-tabs button {
+  padding: 12px 16px;
+  color: #536378;
+  border-bottom: 3px solid transparent;
+}
+.rule-tabs button[aria-pressed="true"] {
+  color: #1b3220;
+  border-color: #79bc39;
+}
+.rule-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.rule-form label,
+.block-options label {
+  display: block;
+  margin: 4px 0;
+}
+.rule-form input:not([type="checkbox"]),
+.rule-form select,
+.block-options select {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+}
+.rule-form input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  vertical-align: middle;
+  accent-color: #578d24;
+}
+.rule-center .commands > input,
+.rule-center .tools > input {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+.rule-center .entry,
+.block-options {
+  overflow-wrap: anywhere;
+}
+.block-options {
+  padding: 14px 0;
+  border-top: 1px solid #e3e7ed;
+  border-bottom: 1px solid #e3e7ed;
+  margin: 12px 0;
+}
+.block-options .commands button {
+  flex: 1 1 165px;
+}
+@media (max-width: 680px) {
+  .rule-form,
+  .rule-stats {
+    grid-template-columns: 1fr;
+  }
+  .rule-tabs button {
+    padding: 10px 6px;
+  }
+}
+
+.rule-center .catalog article {
+  max-height: none;
+  padding: 14px 0;
+}
+.rule-center .catalog article > div {
+  padding: 0;
+  border-bottom: 0;
+}
+.rule-center .entry details {
+  margin: 0;
+  padding: 0;
+}
+.rule-center .entry summary {
+  color: #526174;
+  font-size: 13px;
+}
+.rule-center .entry summary::before {
+  content: "▸";
+  margin-right: 6px;
+}
+.rule-center .entry details[open] summary::before {
+  content: "▾";
+}

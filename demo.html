@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="{{language}}">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>{{Novo cliente}} · LPA</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f2f6f5;
+      color: #142e31;
+      font: 16px system-ui;
+    }
+    main {
+      width: min(540px, 94%);
+      margin: 5vh auto;
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      border: 1px solid #dae4e1;
+    }
+    small {
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #087569;
+    }
+    h1 {
+      margin: 10px 0 24px;
+    }
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    input:not([type="checkbox"]),
+    select,
+    button {
+      display: block;
+      padding: 12px;
+      border: 1px solid #bccaca;
+      border-radius: 8px;
+      margin-top: 6px;
+      width: 100%;
+      font: 16px system-ui;
+    }
+    input {
+      accent-color: #087569;
+    }
+    button {
+      background: #087569;
+      color: white;
+      cursor: pointer;
+    }
+    p {
+      color: #607779;
+    }
+  </style>
+  <main>
+    <small>LPA / {{DEMONSTRAÇÃO}}</small>
+    <h1>{{Novo cliente}}</h1>
+    <form autocomplete="off">
+      <div id="fields">
+        <label
+          >{{Nome completo}}<input required minlength="3" maxlength="100"
+        /></label>
+        <label>Email<input type="email" required maxlength="160" /></label>
+        <label>{{Cidade}}<input required maxlength="80" /></label>
+        <label
+          >{{Plano}}<select required>
+            <option value="">{{Escolher plano}}</option>
+            <option>{{Essencial}}</option>
+            <option>Premium</option>
+          </select></label
+        >
+      </div>
+      <label><input id="business" type="checkbox" /> {{Cliente empresarial}}</label>
+      <div id="company" hidden>
+        <label>{{Nome da empresa}}<input disabled required /></label>
+      </div>
+      <label><input type="checkbox" /> {{Receber novidades}}</label>
+      <button>{{Registar cliente}}</button>
+    </form>
+    <p>{{Simulação local com dados fictícios. Nenhum registo será guardado.}}</p>
+  </main>
+  <script>
+    const form = document.querySelector("form"),
+      business = document.querySelector("#business"),
+      company = document.querySelector("#company");
+    if (location.search === "?v=2") {
+      const group = document.querySelector("#fields");
+      group.append(...Array.from(group.children).reverse());
+    }
+    business.onchange = () => {
+      company.hidden = company.firstElementChild.firstElementChild.disabled =
+        !business.checked;
+    };
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      form.outerHTML = '<h2 role="status">{{Registo simulado com sucesso}}</h2>';
+    };
+  </script>
+</html>

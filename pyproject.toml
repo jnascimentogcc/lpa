@@ -1,0 +1,14 @@
+[project]
+name = "lpa"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["fastapi","httpx","uvicorn[standard]","playwright>=1.55","openai>=2","python-dotenv","psutil>=7.2.2"]
+
+[dependency-groups]
+dev = ["pytest","pytest-asyncio","ruff"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+

@@ -1,0 +1,341 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": "ad.doubleclick.net",
+      "path": "",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "analytics-ipv6.tiktokw.us",
+      "path": "",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "analytics.google.com",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "analytics.tiktok.com",
+      "path": "",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "analytics.tiktokw.us",
+      "path": "",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "bat.bing.com",
+      "path": "",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "region1.analytics.google.com",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "region1.google-analytics.com",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "tr.cdp.nos.pt",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "www.clarity.ms",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "www.google-analytics.com",
+      "path": "",
+      "match": "exact",
+      "category": "Analytics"
+    },
+    {
+      "domain": "bf38790fod.bf.dynatrace.com",
+      "path": "/bf",
+      "match": "exact",
+      "category": "Telemetria"
+    },
+    {
+      "domain": "nostechnology.germany-2.evergage.com",
+      "path": "/pr",
+      "match": "exact",
+      "category": "Personalização"
+    },
+    {
+      "domain": "n2n5o3nlb661.cloud.run",
+      "path": "/events",
+      "match": "exact",
+      "category": "Telemetria"
+    },
+    {
+      "domain": "px.ads.linkedin.com",
+      "path": "/collect",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "px.ads.linkedin.com",
+      "path": "/wa",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "bzr.openai.com",
+      "path": "/v1/sdk/events",
+      "match": "exact",
+      "category": "Telemetria"
+    },
+    {
+      "domain": "adobedc.demdex.net",
+      "path": "/ee/v1/interact",
+      "match": "exact",
+      "category": "Personalização"
+    },
+    {
+      "domain": "adobedc.demdex.net",
+      "path": "/ee/v1/privacy/set-consent",
+      "match": "exact",
+      "category": "Personalização"
+    },
+    {
+      "domain": "e1-0850197d5e074be58352ddc860645af6.ecs.us-east-1.on.aws",
+      "path": "/events",
+      "match": "exact",
+      "category": "Telemetria"
+    },
+    {
+      "domain": "www.facebook.com",
+      "path": "/tr",
+      "match": "exact",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "googleads.g.doubleclick.net",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "googleads.g.doubleclick.net",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "googleads.g.doubleclick.net",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "googleads.g.doubleclick.net",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "googleads.g.doubleclick.net",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "pagead2.googlesyndication.com",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "pagead2.googlesyndication.com",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "pagead2.googlesyndication.com",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "pagead2.googlesyndication.com",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "pagead2.googlesyndication.com",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "stats.g.doubleclick.net",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "stats.g.doubleclick.net",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "stats.g.doubleclick.net",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "stats.g.doubleclick.net",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "stats.g.doubleclick.net",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "td.doubleclick.net",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "td.doubleclick.net",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "td.doubleclick.net",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "td.doubleclick.net",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "td.doubleclick.net",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.com",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.com",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.com",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.com",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.com",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.pt",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.pt",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.pt",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.pt",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.google.pt",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.googleadservices.com",
+      "path": "/ccm/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.googleadservices.com",
+      "path": "/pagead/",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.googleadservices.com",
+      "path": "/g/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.googleadservices.com",
+      "path": "/collect",
+      "match": "prefix",
+      "category": "Publicidade"
+    },
+    {
+      "domain": "www.googleadservices.com",
+      "path": "/activity/",
+      "match": "prefix",
+      "category": "Publicidade"
+    }
+  ]
+}
